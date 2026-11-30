@@ -3,13 +3,13 @@
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-    <title>Persönlicher Blog</title>
+    <title>Anton Köring | Blog</title>
     {{ $css := resources.Get "css/main.css" }}
     <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
 <body>
     {{ partial "nav.html" . }}
-    <h1>Persönlicher Blog</h1>
+    <h1>Anton Köring | Blog</h1>
 
     {{ .Content }}
 
