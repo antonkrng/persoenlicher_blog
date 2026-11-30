@@ -2,7 +2,8 @@
     <a href="/">Startseite</a>
 
     <div class="dropdown">
-        <button class="dropdown-toggle">Reiseberichte ▾</button>
+        <a href="/reiseberichte/">Reiseberichte</a>
+        <button class="dropdown-toggle">▾</button>
         <div class="dropdown-content">
             {{ range where .Site.RegularPages "Section" "reiseberichte" }}
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>
@@ -11,7 +12,8 @@
     </div>
 
     <div class="dropdown">
-        <button class="dropdown-toggle">Projekte ▾</button>
+        <a href="/projekte/">Projekte</a>
+        <button class="dropdown-toggle">▾</button>
         <div class="dropdown-content">
             {{ range where .Site.RegularPages "Section" "projekte" }}
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>
@@ -20,7 +22,8 @@
     </div>
 
     <div class="dropdown">
-        <button class="dropdown-toggle">Sonstiges ▾</button>
+        <a href="/sonstiges/">Sonstiges</a>
+        <button class="dropdown-toggle">▾</button>
         <div class="dropdown-content">
             {{ range where .Site.RegularPages "Section" "sonstiges" }}
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>
