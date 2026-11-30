@@ -2,30 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://anton-koering.de/ueber-mich/</loc>
+    <loc>http://localhost:1313/ueber-mich/</loc>
     <lastmod>2026-11-19T14:53:15+01:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/projekte/hauptstaedte/</loc>
+    <loc>http://localhost:1313/projekte/hauptstaedte/</loc>
     <lastmod>2026-11-02T15:34:03+01:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/projekte/</loc>
+    <loc>http://localhost:1313/projekte/</loc>
     <lastmod>2026-11-02T15:34:03+01:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/reiseberichte/</loc>
+    <loc>http://localhost:1313/reiseberichte/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/reiseberichte/test/</loc>
+    <loc>http://localhost:1313/reiseberichte/test/</loc>
     <lastmod>2026-10-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://anton-koering.de/datenschutz/</loc>
+    <loc>http://localhost:1313/datenschutz/</loc>
   </url><url>
-    <loc>https://anton-koering.de/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>https://anton-koering.de/sonstiges/</loc>
+    <loc>http://localhost:1313/sonstiges/</loc>
   </url><url>
-    <loc>https://anton-koering.de/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>
