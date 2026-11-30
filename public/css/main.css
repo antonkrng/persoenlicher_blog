@@ -97,16 +97,22 @@ nav a {
     border: none;
     font: inherit;
     font-weight: 800;
-    padding: 10px 5px;
+    padding: 10px 0;
     cursor: pointer;
 }
 
 nav a:hover {
     color: #2563eb;
 }
+
 .dropdown {
     position: relative;
 }
+
+.dropdown > a {
+    padding-right: 2px;
+}
+
 .dropdown-content {
     visibility: hidden;
     opacity: 0;
