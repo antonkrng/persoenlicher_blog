@@ -187,9 +187,9 @@ nav a:hover {
         background-color: #e8e2d5;
         border-radius: 12px;
     }
-
-     h1 {
-        overflow-wrap: anywhere;
+    
+    h1 {
+        font-size: 1.8rem;
     }
 }
 
