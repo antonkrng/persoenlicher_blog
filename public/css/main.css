@@ -166,9 +166,7 @@ nav a:hover {
     }
 
     .dropdown-content {
-        position: absolute;
-        top: 100%;
-        left: 0;
+        position: static;
         display: none;
         opacity: 0;
         transform: none;
